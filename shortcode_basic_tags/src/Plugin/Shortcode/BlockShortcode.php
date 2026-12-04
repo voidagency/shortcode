@@ -39,6 +39,7 @@ class BlockShortcode extends ShortcodeBase {
         }
       }
     }
+    return '';
   }
 
   /**

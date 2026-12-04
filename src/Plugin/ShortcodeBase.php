@@ -387,7 +387,7 @@ abstract class ShortcodeBase extends PluginBase implements ShortcodeInterface {
   public function render(array &$elements) {
     /** @var \Drupal\Core\Render\Renderer $renderer */
     $renderer = \Drupal::service('renderer');
-    return $renderer->renderPlain($elements);
+    return $renderer->renderInIsolation($elements);
   }
 
 }
